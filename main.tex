@@ -137,17 +137,26 @@
     \end{adjustwidth}
 } % new environment for one column entries
 
+% \newenvironment{twocolentry}[2][]{
+%     \onecolentry
+%     \def\secondColumn{#2}
+%     \setcolumnwidth{\fill, 2.8 cm}
+%     \begin{paracol}{2}
+% }{
+%     \switchcolumn \raggedleft \secondColumn
+%     \end{paracol}
+%     \endonecolentry
+% } % new environment for two column entries
 \newenvironment{twocolentry}[2][]{
-    \onecolentry
+    \begin{adjustwidth}{0.01 cm}{0 cm}
     \def\secondColumn{#2}
     \setcolumnwidth{\fill, 2.8 cm}
     \begin{paracol}{2}
 }{
     \switchcolumn \raggedleft \secondColumn
     \end{paracol}
-    \endonecolentry
+    \end{adjustwidth}
 } % new environment for two column entries
-
 \newenvironment{threecolentry}[3][]{
     \onecolentry
     \def\thirdColumn{#3}
@@ -217,7 +226,7 @@
         \vspace{0.3 cm}
 
         \normalsize
-        \mbox{{\footnotesize\faMapMarker*}\hspace*{0.13cm}Blacksburg-USA}%
+        \mbox{{\footnotesize\faMapMarker*}\hspace*{0.13cm}Blacksburg,~VA,~USA}%
         \kern 0.25 cm%
         \AND%
         \kern 0.25 cm%
@@ -278,9 +287,10 @@ Soft Haptics and Wearable Robotics; Mechatronic Sensing and Actuation; Neuroreha
     
         \begin{threecolentry}{\textbf{Ph.D.}}{
             Blacksburg,~USA\\
-            2022~–~May~2027%(Expected)
+           2022~–~May~2027\\(Expected)
         }
             \textbf{Engineering Mechanics} (GPA: 4/4) - Ph.D. Candidate\\
+            Advisor: Prof. Netta Gurari\\
             %, \textbf{M.Sc.} along the way) \\
             {Virginia Polytechnic Institute \& State University}\\
             Thesis:~{{Engineering Systems for Quantitative Assessment of Human Somatosensory and Sensorimotor Integration Function}}
@@ -473,7 +483,7 @@ Soft Haptics and Wearable Robotics; Mechatronic Sensing and Actuation; Neuroreha
 \vspace{-1.em}
 \item Tirrell E. M., \textbf{Kalantaryardebily N.}, Hocker J., Bowles C., Parcetich K., Gurari N. ``{\href{https://journals.physiology.org/doi/abs/10.1152/jn.00276.2025}{\color{black}{Perceiving Auditory Stimuli Impacts Conscious Perception of Electrotactile Stimuli in Older Adults}}}'' \textit{Journal of Neurophysiology} (2026).
 
-    \item Tirrell E. M., \textbf{Kalantaryardebily N.}, Hocker J., Bowles C., Parcetich K., Gurari N. "{\href{https://www.sciencedirect.com/science/article/abs/pii/S0166432825004280}{\color{black}{Impact of an Auditory Cognitive Load on Consciously Perceiving Electrotactile Stimuli in Young Adults}}}'' \textit{Behavioural Brain Research}, 496, 115841 (2026).
+    \item Tirrell E. M., \textbf{Kalantaryardebily N.}, Hocker J., Bowles C., Parcetich K., Gurari N. ``{\href{https://www.sciencedirect.com/science/article/abs/pii/S0166432825004280}{\color{black}{Impact of an Auditory Cognitive Load on Consciously Perceiving Electrotactile Stimuli in Young Adults}}}'' \textit{Behavioural Brain Research}, 496, 115841 (2026).
 
     \item Feldbush A. C., \textbf{Kalantaryardebily N.}, Reddy N. A., Soldate J., Faubion-Trejo R., Lisinski J., Bright M. G., Gurari N., LaConte S. M. ``{\href{https://direct.mit.edu/imag/article/doi/10.1162/IMAG.a.1236/136459/Tactile-Force-Evokes-a-Biphasic-BOLD-Response-in}{\color{black}{Tactile Pressure Evokes a Biphasic BOLD Response in Ipsilateral Primary Somatosensory Cortex}}}'' \textit{Imaging Neuroscience} (2026).
     
@@ -533,7 +543,7 @@ U.S. Patent Application (Patent Pending), filed October 2026; claims priority to
 \end{highlights}
 \end{onecolentry}
 
-\vspace{-.8em}
+\vspace{-.5em}
 \section{Conference Publications and Presentations}
 \begin{onecolentry}
 \vspace{-.3em}
@@ -549,14 +559,14 @@ U.S. Patent Application (Patent Pending), filed October 2026; claims priority to
     
     \item \textbf{Kalantaryardebily N.}, Mortazavi M., Babai A. ``{\color{black}{Integrated Guidance and Control of UAVs Using Sliding Mode Control and Constrained Curves}}'' \textit{11th Iranian Aerospace Conference}, Tehran, Iran (2012). In Persian.
 
-\vspace{1.em}
+% \vspace{-.1em}
 \textbf{------------------------------------------------------------------ Hands-On Demonstrations ------------------------------------------------------------------}
 \item Rathore S., Kim A., Segal J., Hollar R., Smith N., Rios J., \textbf{Kalantaryardebily N.}*, Feldbush A. C., Todd J., Parcetich K., Gurari N.
 ``MR-Compatible Tactile Stimulator for Individuals with Stroke'' World Haptics Conference (WHC), Delft, Netherlands (2023) \textbf{\textit{Author marked with * denotes the presenter}}
 %\end{highlights}
 %\end{onecolentry}
 
-%\vspace{-.4em}
+% \vspace{-.2em}
 %\section{Abstract Publications}
 %\begin{onecolentry}
 %\hspace{1.5em}
@@ -578,7 +588,7 @@ U.S. Patent Application (Patent Pending), filed October 2026; claims priority to
 % \vspace{2em}
 \item Nayak K. S., Sydnor L. C., Parcetich K., Paul A., Miner D. G., \textbf{Kalantaryardebily N.}, Wafford Q. E., Sullivan J. E., Gurari N. ``Assessments for Identifying Tactile Deficits at the Upper Extremity of Individuals with Stroke: Preliminary Results of a Scoping Review,'' Poster presented at American Society for Neurorehabilitation, San Antonio, Texas, USA (2024)
 
-% \vspace{1.8em}
+% \vspace{-.2em}
 
 \textbf{----------------------------------------------------- Non-Peer-Reviewed Abstract Publications ------------------------------------------------------}
 \item \textbf{Kalantaryardebily N.}, Gurari N. ``Development and Characterization of a Novel MR-Compatible Tactile Stimulator with Force Estimation.'' Poster presented at Virginia Tech Graduate Research Symposium, Blacksburg, USA (2025)
@@ -589,10 +599,10 @@ U.S. Patent Application (Patent Pending), filed October 2026; claims priority to
 \end{highlights}
 \end{onecolentry}
 
-\vspace{-.6em}
+\vspace{-.2em}
 %*******************************************************************************
 \section{Funded Research Contributions}
-\vspace{-.4em}
+% \vspace{-.2em}
 
 
 
@@ -602,14 +612,14 @@ U.S. Patent Application (Patent Pending), filed October 2026; claims priority to
 \begin{highlights}
 
 \item Title: Impact of Stroke on Peripheral Nerve Signaling\\
-Funder: National Institutes of Health\\
+Funder: National Institutes of Health (Amount Awarded: \$454,240)\\
 PI: Netta Gurari\\
 Role: Graduate Research Assistant\\
 Contribution: experimental setup and protocol development; collection of preliminary data in neurotypical and stroke participants supporting the funded application \\
-Amount Awarded: \$454,240 \\
+% Amount Awarded: \$454,240 \\
 \end{highlights}
 \end{twocolentry}
-\vspace{-.8em}
+\vspace{-.85em}
 
 \begin{twocolentry}{
         2026~-~2027
@@ -617,14 +627,14 @@ Amount Awarded: \$454,240 \\
 \begin{highlights}
 
 \item Title: Open--Access Materials for Educating Students on the Lived Brain Injury Experience\\
-Funder: Dana Foundation NextGen\\
+Funder: Dana Foundation NextGen (Amount Awarded: \$75,000)\\
 PI: Netta Gurari\\
 Role: Graduate Research Assistant\\
 Contribution: Involved with initial documentation\\
-Amount Awarded: \$75,000 \\
+% Amount Awarded: \$75,000 \\
 \end{highlights}
 \end{twocolentry}
-\vspace{-.8em}
+\vspace{-.85em}
 
 \begin{twocolentry}{
         2024~-~2026
@@ -632,14 +642,14 @@ Amount Awarded: \$75,000 \\
 \begin{highlights}
 
 \item Title: Educating Students on Stakeholder Perspectives Following Brain Injury \\
-Funder: Dana Foundation\\
+Funder: Dana Foundation (Amount Awarded: \$75,000)\\
 PI: Netta Gurari\\
 Role: Graduate Research Assistant\\
 Contribution: Involved with course design, implementation, and documentation\\
-Amount Awarded: \$75,000 \\
+% Amount Awarded: \$75,000 \\
 \end{highlights}
 \end{twocolentry}
-\vspace{-.8em}
+\vspace{-.85em}
 
 
 
@@ -650,14 +660,14 @@ Amount Awarded: \$75,000 \\
 \begin{highlights}
 
 \item Title: Impact of Movement Following Stroke on Perceiving Physical Stimuli during Bimanual Tasks\\
-Funder: 4-VA Collaborative Research Grant\\
+Funder: 4-VA Collaborative Research Grant (Amount Awarded: \$30,000)\\
 PI: Netta Gurari\\
 Role: Graduate Research Assistant\\
 Contribution: Involved with grant writing, implementation, and data collection\\
-Amount Awarded: \$30,000 \\
+% Amount Awarded: \$30,000 \\
 \end{highlights}
 \end{twocolentry}
-\vspace{-.8em}
+% \vspace{-.85em}
 
 \begin{twocolentry}{
         2025~-~2026
@@ -665,11 +675,11 @@ Amount Awarded: \$30,000 \\
 \begin{highlights}
 
 \item Title: Impact of Movement on Perceiving Touch Stimuli during Tasks that use Both Arms following Stroke\\
-Funder: Radford University SEED Grant Program\\
+Funder: Radford University SEED Grant Program (Amount Awarded: \$10,000)\\
 PI: Arco Paul\\
 Role: Graduate Research Assistant \\
 Contribution: Involved with grant writing, implementation, and data collection\\
-Amount Awarded: \$10,000 \\
+% Amount Awarded: \$10,000 \\
 \end{highlights}
 \end{twocolentry}
 
@@ -720,26 +730,70 @@ Amount Awarded: \$10,000 \\
              \textbf{Job title:} &  \textbf{Doctoral Researcher}\\  % – Robotics Systems \& Software Engineer}\\  
             \end{tabular}
 
-            \begin{highlights}
 
-                 %\item Assisted in the preparation of three grant proposals, including 4‑VA (Virginia state collaboration grant), NIH R21, and NSF submissions.
-                \item Integrated Delsys wireless electromyography (EMG) into a custom sensorimotor assessment platform using TCP/IP communication, enabling real-time EMG data acquisition and automated data logging.
-                \item Designed and developed a compact, pneumatically controlled, MRI-compatible soft haptic device incorporating a Kirigami-based structure, fiber-optic displacement sensing, and pressure sensing, enabling precise force delivery from 0–3.8~N with <0.01~N force modulation.
-                \item Developed real-time force estimation algorithms for the MRI-compatible tactile stimulator using physics-based modeling and neural networks, achieving force estimation errors of 0.087 ± 0.174~N (physical model) and 0.060 ± 0.031~N (neural network) at a 3.57~N applied force level.
-                 \item Designed and built experimental test platforms, calibration protocols, and integrated data acquisition systems combining force, displacement, and pressure sensing for device parameter identification and validation of physics-based and neural-network force estimation models.
-                \item Developed GUI-based software for real-time experimental control, data acquisition, visualization, and analysis in tactile perception studies.
-                \item Developed integrated software and experimental systems using Quanser and NI DAQ platforms for 1 kHz real-time measurement and quantitative assessment of peripheral nerve responses to tactile and electrical stimuli.
-                \item Evaluated the reliability and repeatability of median and ulnar nerve excitability and conduction measurements under tactile and electrical stimulation.
-                \item Applied threshold--tracking techniques to quantitatively evaluate peripheral nerve excitability in individuals with stroke.
-                % \item Engineered an offline data acquisition framework utilizing force, displacement, and pressure sensors to enable neural network-based force estimation. 
-                % \item Led system integration for an MRI-compatible pneumatic tactile stimulator. 
-                %\item Developed experimentation and designed a benchtop to characterize tactile stimuli forces. 
-                % \item Enhanced Python-based software by developing a GUI and modifying data acquisition features.
-                \item Designed and developed integrated mechatronic experimental platforms for movement-constrained sensorimotor testing, incorporating force/torque sensing and tactile/electrical stimulation to evaluate changes in human sensory perception during movement.
-                \item Conducted human-subject studies with individuals with brain injury and healthy adults to quantitatively assess sensory perception and sensorimotor function. 
-                \item Led and mentored a student team in developing assistive goggle technology for individuals with brain injury and vision impairments.
-                %\item Mentored undergraduate and graduate students in different studies.
-            \end{highlights}
+% \textbf{Selected Technical Achievements}
+% \begin{highlights}
+% \item \textbf{MRI-Compatible Tactile Stimulator:} Co-invented a compact soft pneumatic stimulator with embedded fiber-optic and pressure sensing; took it from concept to human-subject MRI studies and a patent application. \textbf{Key achievement:} $<$0.01~N force resolution over 0--3.8~N.
+% \item \textbf{Real-Time Force Estimation:} Developed physics-based and neural-network estimators, reducing estimation error from 0.087~N to 0.060~N at 3.57~N.
+% \item \textbf{Microvolt-Level Nerve Recording:} Built a sensory nerve recording system (Digitimer amplifier, HumBug, NI DAQ) for measuring responses to tactile and electrical stimuli.
+% \item \textbf{Sensorimotor Assessment Platform:} Designed the mechanical, electrical, and software systems integrating force/torque sensing, wireless EMG, and electrical stimulation; system generated preliminary data supporting a funded NIH award (\$454K).
+% \end{highlights}
+
+
+
+\vspace{0.2em}
+\hspace{1em}\textcolor{primaryColor}{\textbf{Haptics and Tactile Stimulation Technologies}}
+\begin{highlights}
+
+\item \textbf{Pneumatic tactile stimulator and system:} Developed an MR-compatible pneumatic tactile stimulator with closed-loop pressure control and validated it in fMRI studies conducted with collaborators in healthy young adults (2 journal publications: co-first-author, second-author).
+
+\item \textbf{MR-compatible Kirigami stimulator:} Co-invented a compact pneumatic tactile stimulator for MRI studies in individuals with stroke, featuring a customizable Kirigami design and real-time pressure and displacement sensing, delivering forces of 0--3.8~N with $<$0.01~N resolution (1 journal publication: co-first-author; patent pending).
+
+\item \textbf{Real-time force estimation:} Developed physics-based and neural-network models for real-time force estimation from pressure and displacement measurements, and built test benches and calibration protocols for model identification and validation, achieving estimation errors of 0.087~$\pm$~0.174~N and 0.060~$\pm$~0.031~N, respectively, at a 3.57~N applied force (1 journal publication: first-author).
+
+\item \textbf{Portable tactile stimulator:} Developed a compact, low-cost, portable version of the Kirigami stimulation system for objective somatosensory assessment in clinical settings (first-author poster, ASNR 2026).
+
+\item \textbf{Piezoelectric elastomer stimulator:} Built and tested a feasibility prototype of a soft tactile stimulator with integrated piezoelectric sensing.
+
+\item \textbf{Electrotactile testing system:} Developed an automated system for electrotactile perception testing in physiological studies of young and older adults (3 journal publications: second-author).
+
+\end{highlights}
+
+ \vspace{-.1 em}
+%------------------------------------------------------------
+\hspace{1em}\textcolor{primaryColor}{\textbf{Sensorimotor Assessment and Mechatronic Systems}}
+\begin{highlights}
+
+\item \textbf{Mechanical design:} Co-designed and built, with a master's student, a modular bilateral upper-limb testing platform with independently adjustable arm height, position, and orientation, enabling rapid participant-specific configuration for healthy individuals and individuals with stroke.
+
+\item \textbf{Mechatronic system integration:} Integrated two 6-DOF force/torque sensors (HBM MCS10 via QuantumX), wireless surface EMG (Delsys Trigno via TCP/IP), and pneumatic tactile and electrical stimulators controlled via Quanser Q8-USB, enabling real-time multichannel data acquisition and coordinated stimulus delivery.
+
+\item \textbf{Software and experimental control:} Developed Python-based control software featuring a user-friendly GUI, stimulus amplitude and timing control, torque-dependent stimulus delivery, knob-based stimulus adjustment and automated staircase-based detection-threshold estimation, real-time audiovisual feedback, configurable test sequencing, and robust data saving.
+
+\item \textbf{Human-subject research:} Configured REDCap for data management, recruited participants, conducted sensorimotor assessments, and quantified the effects of graded unilateral and bilateral motor activation on tactile perception in healthy adults ($n=12$). Extended the platform to studies in individuals with stroke and comparisons of mechanical and electrical tactile perception (3 manuscripts under review or in preparation: 2 first-author, 1 middle-author).
+
+% \item \textbf{Research outcomes:} Three journal manuscripts (two first-author, one middle-author; under review or in preparation).
+
+\end{highlights}
+ \vspace{-.1 em}
+%------------------------------------------------------------
+%------------------------------------------------------------
+\hspace{1em}\textcolor{primaryColor}{\textbf{Peripheral Nerve Assessment}}
+\begin{highlights}
+
+\item \textbf{Threshold-tracking nerve excitability:} Configured the threshold-tracking system, developed experimental protocols, recruited healthy participants, and collected median nerve excitability data in healthy adults and individuals with stroke, providing preliminary data supporting a successful NIH grant application.
+
+\item \textbf{Custom nerve stimulation and recording system:} Integrated stimulation, amplification, noise suppression, and data acquisition hardware (Digitimer DS8R stimulator, D440 amplifier, HumBug noise eliminator, NI DAQ, Quanser Q8-USB) and developed custom software for controlled tactile and electrical stimulus delivery and acquisition of microvolt-level sensory nerve responses; evaluated the reliability of median and ulnar nerve conduction and excitability measurements.
+
+ \vspace{-.1 em}
+\end{highlights}
+\hspace{1em}\textcolor{primaryColor}{\textbf{Research Leadership}}
+\begin{highlights}
+
+\item \textbf{Smart goggle project:} Co-initiated and led a biomedical engineering senior design team developing assistive smart goggles for individuals with brain injury and vision impairments.
+
+\end{highlights}
+
         \end{twocolentry}
 
 %***********
@@ -758,11 +812,19 @@ Amount Awarded: \$10,000 \\
             \end{tabular}
                       
             \begin{highlights}
-                \item Created an active thermal management model and updated sensor and actuator models for diesel engines within a real-time Software-in-the-Loop (SiL) framework.           
-                \item Developed automated validation tools for Software-in-the-Loop (SiL) testing and release verification of powertrain software.
-                \item Debugged and resolved software integration issues across embedded vehicle control systems, including CAN-based communication, signal validation, and system-level troubleshooting.
-                \item Enhanced the integrated real-time operating system for diesel engine SiL software to ensure compatibility with the Functional Mock-up Interface (FMI) standard.
+            
+            \item \textbf{Thermal system modeling and simulation:} Developed an active thermal management model and updated sensor and actuator models for diesel engines within a real-time Software-in-the-Loop (SiL) framework, verifying model inputs and outputs against engine control software.
+            
+            \item \textbf{Automated SiL validation:} Developed automated software validation tools for calibration parameters and sensor and actuator signals, streamlining powertrain software verification and accelerating SiL releases.
+            
+            \item \textbf{Software integration and debugging:} Diagnosed and resolved software integration issues across embedded vehicle control systems, including ECU software debugging, CAN-based communication, signal validation, and system-level troubleshooting for new engine software releases.
+            
+            \item \textbf{FMI compatibility:} Enhanced the integrated real-time operating system for diesel engine SiL simulation to ensure compatibility with the Functional Mock-up Interface (FMI) standard.
+            
+            \item \textbf{Technical training and knowledge transfer:} Trained team members on SiL platform operation and automated validation tools to ensure operational continuity.
+            
             \end{highlights}
+
         \end{twocolentry}
 %***********
         \vspace{.3 cm}
@@ -780,13 +842,13 @@ Amount Awarded: \$10,000 \\
             \textbf{Job title:} & \textbf{Vehicle Dynamics \& HiL Simulation Engineer}  
             \end{tabular}
     
-            \begin{highlights}
-                \item Designed, prepared, and executed the Hardware-in-the-Loop (HiL) platform using dSPACE.
-                \item Developed, implemented, and validated a 14-degree-of-freedom real-time simulation.
-                \item Configured TCP/IP Ethernet communications between testbench and dSPACE.
-                \item Designed ControlDesk human--machine interface for real-time data acquisition and testing.
-                \item Created urban environment visualization in Motion-Desk software for a driving simulator.
-            \end{highlights}
+        \begin{highlights}
+        \item \textbf{Vehicle dynamics modeling:} Determined the model fidelity required for the available test hardware and developed a 14-degree-of-freedom vehicle dynamics model and simulation in MATLAB /Simulink.
+        \item \textbf{Real-time HiL platform:} Deployed the model for real-time execution on dSPACE hardware, developed a ControlDesk interface for real-time monitoring and data acquisition, and established TCP/IP communication between dSPACE and the hardware testbench.
+        \item \textbf{Driver-in-the-loop simulator:} Built a MotionDesk 3D visualization environment and integrated a steering wheel and pedals as the human interface for interactive driving.
+        \item \textbf{System integration and testing:} Integrated the model, real-time hardware, testbench, and driver interface into a complete Hardware-in-the-Loop platform and successfully ran real-time HiL tests.
+        \item \textbf{Machine learning-based tire force estimation:} Developed and implemented a multilayer perceptron (MLP) neural network using the Levenberg--Marquardt training algorithm for lateral tire force estimation, and evaluated the effects of network architecture and training parameters on prediction accuracy (1 journal publication, second-author).
+        \end{highlights}
         \end{twocolentry}
 %***********
         % \vspace{.7 cm}
@@ -804,9 +866,10 @@ Amount Awarded: \$10,000 \\
             \end{tabular}
     
             \begin{highlights}
-                \item Conducted comprehensive modeling and design verification for a manned ducted fan aerial vehicle (Jetpack).
-                \item Formulated and implemented simulation-driven gain scheduling PID controller design.
-                \item Developed dynamic models, simulations, and control algorithms for underwater vehicles and quadrotors.
+
+            \item \textbf{Ducted-fan aerial vehicle (jetpack):} Performed design verification, dynamic modeling, and simulation; designed gain-scheduled PID flight controllers and validated them on a radio-controlled subscale prototype (1 conference paper).
+            \item \textbf{Robotic vehicles:} Developed dynamic models, simulations, and control algorithms for underwater vehicles and quadrotors.
+
             \end{highlights}
         \end{twocolentry}
 %***********
@@ -826,9 +889,12 @@ Amount Awarded: \$10,000 \\
             \end{tabular}
     
             \begin{highlights}
-                \item Developed dynamic models, simulations, and feedback-linearization controllers for CubeSat attitude determination and control systems.
-                \item Validated attitude determination and control algorithms using SiL and HiL testing.
-                \item Designed satellite test facilities, including a sun simulator and mass-balancing system for a 3-degree-of-freedom air-bearing test platform.
+
+            \item \textbf{Attitude dynamics and control:} Developed a 6-degree-of-freedom CubeSat dynamics simulation with sensor and actuator models, and designed feedback-linearization controllers for attitude determination and control.
+            \item \textbf{SiL/HiL validation:} Set up a Software-in-the-Loop test environment and validated the attitude determination and control algorithms through SiL and HiL testing.
+            \item \textbf{Air-bearing test platform:} Designed the mass-balancing system for a 3-degree-of-freedom air-bearing platform, aligning the center of mass with the center of rotation to minimize gravity-induced disturbance torques and enabling fine-tuning for different attitude control and sensor test configurations.
+            \item \textbf{Space environment simulators:} Designed a sun simulator and a magnetic field simulator to reproduce on-orbit conditions for ground testing of attitude sensors and actuators.
+
             \end{highlights}
         \end{twocolentry}
 
@@ -850,7 +916,7 @@ Amount Awarded: \$10,000 \\
     
             \begin{highlights}
                 % \item Designed and delivered \textbf{problem-solving lectures} on topics including Dynamics 1, Dynamics 2, and Vibrations. 
-                \item Identified methods, assumptions, and procedures for sun sensor and magnetometer calibration. %(Summer internship with AUTSAT1 (Amirkabir University of Technology (AUT) microsatellite))
+                \item \textbf{Sensor calibration:} Reviewed and documented calibration methods, assumptions, and procedures for the microsatellite's sun sensor and magnetometer. %(Summer internship with AUTSAT1 (Amirkabir University of Technology (AUT) microsatellite))
             \end{highlights}
         \end{twocolentry}
         
@@ -962,7 +1028,7 @@ Amount Awarded: \$10,000 \\
 %*******************************************************************************
 %*******************************************************************************
 %*******************************************************************************
-\vspace{-.8em}
+% \vspace{-.8em}
 \section{Teaching Experience}
 
 \begin{twocolentry}{
@@ -1000,7 +1066,7 @@ Amount Awarded: \$10,000 \\
                  \item Assisted in grading homework and course projects.
         \end{highlights}
 \end{twocolentry}
-
+% \vspace{1em}
 \begin{twocolentry}{
         Spring 2023\\
         Fall 2022\\
@@ -1094,7 +1160,7 @@ Amount Awarded: \$10,000 \\
 
 
 %*******************************************************************************
-\vspace{-.8em}
+\vspace{-.6em}
 \section{Mentoring Experience}
 \vspace{-.1em}
 % \begin{twocolentry}{
@@ -1446,22 +1512,40 @@ Sanivarapu }}\\
 % % \end{highlights}
 % % \end{twocolentry}
 %*******************************************************************************
-\vspace{-.8em}
-\section{Peer-Review Activities}
+% \vspace{-.8em}
+% \section{Peer-Review Activities}
+% \begin{onecolentry}
+% % \vspace{-.7em}
+% \begin{highlights}
+%     % \item IEEE Transactions on Neural Systems and Rehabilitation Engineering (IEEE) 
+%     \item IEEE Transactions on Haptics (IEEE) - 10 reviews % 11 reviews
+%     \item Data in Brief (Elsevier) - 2 reviews
+%     \item Scientific Reports (Springer Nature) - 1 review
+%     \item Discover Neuroscience (Springer Nature) - 3 reviews
+%     % \item Scientific Reports (Springer Nature) - 1 review
+%     \item IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) - 1 review
+%     \item IEEE Conference on Control Technology and Applications (CCTA) - 1 review
+% \end{highlights}
+% \end{onecolentry}
+\vspace{-.3em}
+\section{Professional and Academic Service}
 \begin{onecolentry}
-\vspace{-.7em}
+\textbf{\large{Peer Review}}
 \begin{highlights}
-    % \item IEEE Transactions on Neural Systems and Rehabilitation Engineering (IEEE) 
-    \item IEEE Transactions on Haptics (IEEE) - 10 reviews % 11 reviews
+    \item IEEE Transactions on Haptics (IEEE) - 10 reviews
     \item Data in Brief (Elsevier) - 2 reviews
     \item Scientific Reports (Springer Nature) - 1 review
     \item Discover Neuroscience (Springer Nature) - 3 reviews
-    % \item Scientific Reports (Springer Nature) - 1 review
     \item IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) - 1 review
     \item IEEE Conference on Control Technology and Applications (CCTA) - 1 review
 \end{highlights}
-\end{onecolentry}
 
+\textbf{\large{Department and Community Service}}
+\begin{highlights}
+    \item Peer Mentor for incoming Engineering Science and Mechanics graduate students, Virginia Tech (2023 -- Present)
+    \item Editor, \textit{Aeropik} student aerospace magazine, Amirkabir University of Technology (2007 -- 2008)
+\end{highlights}
+\end{onecolentry}
 %*******************************************************************************
 % \vspace{3em}
 \vspace{-.5em}
@@ -1492,7 +1576,7 @@ Sanivarapu }}\\
 
 \end{highlights}
 \end{twocolentry}
-\vspace{1em}
+\vspace{.7em}
 \textbf{\large{Coverage of Research}} \\
 \vspace{-.6em}
 \begin{twocolentry}
@@ -1575,17 +1659,45 @@ Sanivarapu }}\\
     %             \textbf{General:} &  Windows/Mac OS, MS Office, LaTeX \\ 
     %             \textbf{Additional exposure:} & Linux, PLC programming\\
     %             \end{tabular}
-    \section{Technical Skills}
-        \begin{tabular}{p{0.22\linewidth} p{0.73\linewidth}}
-        \textbf{Programming:} & Python (NumPy, Pandas, multithreading, Tkinter/wxPython GUIs), MATLAB, C/C++, R \\
-        \textbf{Modeling \& Control:} & MATLAB/Simulink, physics-based modeling, system identification, neural-network estimation, PID/sliding-mode/feedback-linearization control \\
-        \textbf{Real-Time \& DAQ:} & Quanser, NI DAQ, dSPACE (ControlDesk), HBM QuantumX, LabVIEW, TCP/IP communication, SiL/HiL testing \\
-        \textbf{Hardware \& Sensing:} & Pneumatic soft actuators, MRI-compatible device design, fiber-optic displacement, force/torque and pressure sensing, sensor calibration \\
-        \textbf{\mbox{Human-Subject Research:}} & Psychophysical tactile testing, electrotactile stimulation, EMG (Delsys), nerve conduction and threshold-tracking excitability, stroke and brain-injury populations \\
-        \textbf{Design \& Tools:} & SOLIDWORKS, CATIA, Mathematica, Git, Visual Studio, \LaTeX \\
-        \end{tabular}
+    % \section{Technical Skills}
+    %     \begin{tabular}{p{0.22\linewidth} p{0.73\linewidth}}
+    %     \textbf{Programming:} & Python (NumPy, Pandas, multithreading, Tkinter/wxPython GUIs), MATLAB, C/C++, R \\
+    %     \textbf{Modeling \& Control:} & MATLAB/Simulink, physics-based modeling, system identification, neural-network estimation, PID/sliding-mode/feedback-linearization control \\
+    %     \textbf{Real-Time \& DAQ:} & Quanser, NI DAQ, dSPACE (ControlDesk), HBM QuantumX, LabVIEW, TCP/IP communication, SiL/HiL testing \\
+    %     \textbf{Hardware \& Sensing:} & Pneumatic soft actuators, MRI-compatible device design, fiber-optic displacement, force/torque and pressure sensing, sensor calibration \\
+    %     \textbf{\mbox{Human-Subject Research:}} & Psychophysical tactile testing, electrotactile stimulation, EMG (Delsys), nerve conduction and threshold-tracking excitability, stroke and brain-injury populations \\
+    %     \textbf{Design \& Tools:} & SOLIDWORKS, CATIA, Mathematica, Git, Visual Studio, LaTeX \\
+    %     \end{tabular}
+
+\section{Technical Skills}
+% \begin{tabular}{p{0.22\linewidth} p{0.70\linewidth}}
+% \textbf{Haptic \& Stimulation Devices:} & Soft pneumatic actuators, Kirigami structures, MR-compatible device design, closed-loop pressure control, electrotactile stimulation (Digitimer DS8R/DS5) \\
+% \textbf{Sensing \& Instrumentation:} & force/torque sensing (HBM MCS10), fiber-optic displacement and pressure sensing, wireless surface EMG (Delsys Trigno), sensor calibration and test-bench design \\
+% \textbf{Electrophysiology:} & Microvolt-level nerve recording (Digitimer D440, HumBug), nerve conduction studies, threshold-tracking nerve excitability, noise suppression \\
+% \textbf{Real-Time Systems \& DAQ:} & Quanser Q8-USB, NI DAQ, HBM QuantumX, dSPACE (ControlDesk), HiL/SiL testing, TCP/IP and CAN communication, multichannel synchronization \\
+% \textbf{Modeling, Control \& Estimation:} & MATLAB/Simulink, physics-based modeling, system identification, neural-network force estimation, PID/sliding-mode/feedback-linearization control, vehicle and spacecraft dynamics \\
+% \textbf{Software Development:} & Python (NumPy, Pandas, multithreading, Tkinter/wxPython/PyQt GUIs), C/C++, MATLAB, LabVIEW, Git; experiment-control software with fail-safe data logging \\
+% \textbf{Human-Subject Research:} & Psychophysics (method of adjustments, staircase procedures), IRB protocol development, participant recruitment, REDCap, studies in stroke and brain-injury populations \\
+% \textbf{Data Analysis:} & Signal processing, statistical analysis, and data visualization (Python, MATLAB, R) \\
+% \textbf{Mechanical Design:} & SOLIDWORKS, CATIA, 3D printing, modular fixtures for human-subject testing \\
 
 
+
+
+\begin{tabular}{p{0.27\linewidth} p{0.70\linewidth}}
+\textbf{\mbox{Haptic \& Stimulation Devices:}} & Soft pneumatic actuators, Kirigami structures, MR-compatible device design, closed-loop pressure control, electrotactile stimulation (Digitimer DS8R/DS5) \\
+\textbf{Sensing \& Instrumentation:} & force/torque sensing (HBM MCS10), fiber-optic displacement and pressure sensing, wireless surface EMG (Delsys Trigno), sensor calibration and test-bench design \\
+\textbf{Electrophysiology:} & Microvolt-level nerve recording (Digitimer D440, HumBug), nerve conduction studies, threshold-tracking nerve excitability, noise suppression \\
+\textbf{Real-Time Systems \& DAQ:} & Quanser Q8-USB, NI DAQ, HBM QuantumX, dSPACE (ControlDesk), HiL/SiL testing, TCP/IP and CAN communication, multichannel synchronization \\
+\textbf{\mbox{Modeling, Control \& Estimation:}} & MATLAB/Simulink, physics-based modeling, system identification, neural-network force estimation, PID/sliding-mode/feedback-linearization control, vehicle and spacecraft dynamics \\
+\textbf{Software Development:} & Python (NumPy, Pandas, multithreading, Tkinter/wxPython/PyQt GUIs), C/C++, MATLAB, LabVIEW, Git; experiment-control software with fail-safe data logging \\
+\textbf{Human-Subject Research:} & Psychophysics (method of adjustments, staircase procedures), IRB protocol development, participant recruitment, REDCap, studies in stroke and brain-injury populations \\
+\textbf{Data Analysis:} & Signal processing, statistical analysis, and data visualization (Python, MATLAB, R) \\
+\textbf{Mechanical Design:} & SOLIDWORKS, CATIA, 3D printing, modular fixtures for human-subject testing \\
+
+
+
+\end{tabular}
 %*********************************************************************** 
 % \section{Research Interest}
 % Robotics, Haptics, Machine Learning, Filtering, System Identification, Manufacturing Automation, Production Management, Dynamics and Control, Automation, Guidance and Navigation 
@@ -1601,5 +1713,18 @@ Sanivarapu }}\\
 %     % If showtext is 0, this text will appear
 %     This is alternate text or no text at all when \showtext\ is set to 0.
 % }
-
+% \vspace{-.5em}
+% \section{References}
+% \begin{onecolentry}
+% \begin{tabular}{p{0.48\linewidth} p{0.48\linewidth}}
+% \textbf{Prof. Netta Gurari} (Ph.D. Advisor) & \textbf{Prof. Suyi Li}\\
+% Department of Mechanical Engineering & Department of Mechanical Engineering\\
+% Virginia Tech & Virginia Tech\\
+% \href{mailto:EMAIL}{EMAIL} & \href{mailto:EMAIL}{EMAIL}\\[0.6em]
+% \textbf{Prof. Stephen LaConte} & \textbf{Dr. Kristen Parcetich}\\
+% Fralin Biomedical Research Institute & DEPARTMENT\\
+% Virginia Tech & INSTITUTION\\
+% \href{mailto:EMAIL}{EMAIL} & \href{mailto:EMAIL}{EMAIL}\\
+% \end{tabular}
+% \end{onecolentry}
 \end{document}
