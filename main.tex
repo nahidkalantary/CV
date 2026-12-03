@@ -793,7 +793,7 @@ Designed and implemented the experimental platform, integrating pneumatic actuat
 
 \item \textbf{Threshold-tracking nerve excitability:} Configured the threshold-tracking system, developed experimental protocols, recruited healthy participants, and collected median nerve excitability data in healthy adults and individuals with stroke, providing preliminary data supporting a successful NIH grant application.
 
-\item \textbf{Custom nerve stimulation and recording system:} Integrated stimulation, amplification, noise suppression, and data acquisition hardware (Digitimer DS8R stimulator, D440 amplifier, HumBug noise eliminator, NI DAQ, Quanser Q8-USB) and developed custom software for controlled tactile and electrical stimulus delivery and acquisition of microvolt-level sensory nerve responses; evaluated the reliability of median and ulnar nerve conduction and excitability measurements.
+\item \textbf{Custom nerve stimulation and recording system:} Integrated stimulation, amplification, noise suppression, skin temperature sensing, and data acquisition hardware (Digitimer DS8R stimulator, D440 amplifier, HumBug noise eliminator, NI DAQ, Quanser Q8-USB) and developed custom software for controlled tactile and electrical stimulus delivery and acquisition of microvolt-level sensory nerve responses; evaluated the reliability of median and ulnar nerve conduction and excitability measurements.
 
  \vspace{-.1 em}
 \end{highlights}
@@ -928,7 +928,7 @@ Designed and implemented the experimental platform, integrating pneumatic actuat
     
             \begin{highlights}
             
-            \item \textbf{Three-axis attitude dynamics test platform:} Designed the mass-balancing system with manual and automatic fine-tuning capabilities for a 3-degree-of-freedom air-bearing platform, aligning the center of mass with the center of rotation to minimize gravity-induced disturbance torques and accommodate different attitude control and sensor testing configurations.
+            \item \textbf{Three-axis attitude dynamics test platform:} Designed, built, and tested the mass-balancing system with manual and automatic fine-tuning capabilities for a 3-degree-of-freedom air-bearing platform, aligning the center of mass with the center of rotation to minimize gravity-induced disturbance torques and accommodate different attitude control and sensor testing configurations.
             \item \textbf{Spacecraft attitude control test facilities:} Designed a sun simulator and a magnetic field simulator to reproduce on-orbit conditions for ground testing of attitude sensors and actuators.
 
             \end{highlights}
@@ -1722,13 +1722,14 @@ Sanivarapu }}\\
 
 \begin{tabular}{p{0.27\linewidth} p{0.70\linewidth}}
 \textbf{Real-Time Systems \& DAQ:} & Quanser Q8-USB, NI DAQ (Python nidaqmx, MATLAB Data Acquisition Toolbox), HBM QuantumX, dSPACE (ControlDesk, MotionDesk), HiL/SiL testing, TCP/IP and CAN communication, multichannel synchronization, xPC Target\\%Simulink Real-Time (formerly xPC Target) \\
-\textbf{Test Equipment Design:} & Air-bearing platform mass-balancing system, Helmholtz-coil magnetic field and sun simulators; designed and built calibration test benches for fiber-optic displacement and force sensors, and quick-mount fixtures for device characterization and force-estimation validation \\
-\textbf{Sensing \& Instrumentation:} & Force/torque sensing (HBM MCS10), fiber-optic displacement and pressure sensing, wireless surface EMG (Delsys Trigno), sensor calibration and test-bench design \\
-\textbf{Software Development:} & Python (NumPy, Pandas, multiprocessing, multithreading, Python.NET, Tkinter/wxPython/PyQt GUIs), C/C++, MATLAB, LabVIEW, Git; real-time experimental control software with automated data logging and error handling \\
-\textbf{\mbox{Modeling, Control \& Estimation:}} & MATLAB/Simulink, physics-based modeling, system identification, neural-network force estimation, PID/sliding-mode/feedback-linearization control, vehicle and spacecraft dynamics \\
+\textbf{Test Rigs \& Facilities:} & Design and fabrication of custom sensor calibration and force-estimation validation test benches and air-bearing platform mass-balancing systems; design of Helmholtz-coil magnetic field simulators and sun simulators \\
+\textbf{Sensing \& Instrumentation:} & Force/torque sensing (HBM MCS10), fiber-optic displacement sensing (PHILTEC RC125), laser displacement sensing (Keyence IL-030), electronic pressure regulation (QBX/QPV), wireless surface EMG (Delsys Trigno), skin temperature sensor \\
+\textbf{Software Development:} & Python (NumPy, Pandas, multiprocessing, multithreading, Python.NET, Tkinter/wxPython/PyQt GUIs), C/C++, MATLAB, LabVIEW, Batch scripting, Git; real-time experimental control software with automated data logging and error handling \\
+\textbf{\mbox{Modeling, Control \& Estimation:}} & MATLAB/Simulink, physics-based modeling, system identification, neural-network force estimation, PID and gain scheduling, sliding-mode and feedback-linearization control, dynamic modeling and simulation of automotive vehicles (14-DOF), quadrotors, ducted-fan aerial vehicles, UAVs, and spacecraft\\
 
-\textbf{\mbox{Haptic \& Stimulation Devices:}} & Soft pneumatic actuators, Kirigami structures, MR-compatible device design, closed-loop pressure control, electrotactile stimulation (Digitimer DS8R/DS5) \\
-\textbf{Electrophysiology:} & Microvolt-level nerve recording (Digitimer D440, HumBug), nerve conduction studies, threshold-tracking nerve excitability, noise suppression \\
+% \textbf{\mbox{Haptic \& Stimulation Devices:}} & Soft pneumatic actuators, Kirigami structures, MR-compatible device design, closed-loop pressure control, \\
+\textbf{Electrophysiology:} &  Electrotactile stimulation (Digitimer DS8R/DS5), microvolt-level nerve recording (Digitimer D440, HumBug), nerve conduction studies (Natus), threshold-tracking nerve excitability, noise suppression, 
+skin temperature monitoring \\
 \textbf{Human-Subject Research:} & Psychophysics (method of adjustments, staircase procedures), IRB protocol development, participant recruitment, REDCap, studies in stroke and brain-injury populations \\
 \textbf{Data Analysis:} & Signal processing, statistical analysis, and data visualization (Python, MATLAB, R) \\
 \textbf{Mechanical Design:} & SOLIDWORKS, CATIA, 3D printing (FDM with PLA/TPU, SLA resin), modular fixtures for human-subject testing \\
